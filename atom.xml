@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://celiatennis.org</id>
     <title>The Tennis Journey of Rising Star Celia</title>
-    <updated>2026-12-15T13:13:04.858Z</updated>
+    <updated>2026-12-15T13:21:29.892Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://celiatennis.org"/>
     <link rel="self" href="https://celiatennis.org/atom.xml"/>
@@ -15,8 +15,8 @@
         <id>https://celiatennis.org/post/20261215-for-my-11th-birthday-i-received-a-video-gift-from-eight-years-in-the-future-this-is-my-big-goal/</id>
         <link href="https://celiatennis.org/post/20261215-for-my-11th-birthday-i-received-a-video-gift-from-eight-years-in-the-future-this-is-my-big-goal/">
         </link>
-        <updated>2026-12-15T09:48:27.000Z</updated>
-        <content type="html"><![CDATA[<p><a href="/videos/Celia2034WTA.mp4" title="/videos/20261215cover.jpg">video</a></p>
+        <updated>2026-12-15T08:48:27.000Z</updated>
+        <content type="html"><![CDATA[<p><a href="/videos/Celia2034WTA.mp4" title="/videos/Celia2034WTA.jpg">video</a></p>
 <figure data-type="image" tabindex="1"><img src="https://celiatennis.org/post-images/1797338863455.jpg" alt="" loading="lazy"></figure>
 ]]></content>
     </entry>
@@ -25,8 +25,8 @@
         <id>https://celiatennis.org/post/20261215-11-sui-sheng-ri-shou-dao-yi-fen-lai-zi-ba-nian-hou-de-shi-pin-li-wu-zhe-jiu-shi-wo-de-da-mu-biao/</id>
         <link href="https://celiatennis.org/post/20261215-11-sui-sheng-ri-shou-dao-yi-fen-lai-zi-ba-nian-hou-de-shi-pin-li-wu-zhe-jiu-shi-wo-de-da-mu-biao/">
         </link>
-        <updated>2026-12-15T08:32:37.000Z</updated>
-        <content type="html"><![CDATA[<p><a href="/videos/Celia2034WTA.mp4" title="/videos/20261215cover.jpg">video</a></p>
+        <updated>2026-12-15T07:32:37.000Z</updated>
+        <content type="html"><![CDATA[<p><a href="/videos/Celia2034WTA.mp4" title="/videos/Celia2034WTA.jpg">video</a></p>
 <figure data-type="image" tabindex="1"><img src="https://celiatennis.org/post-images/1797338863455.jpg" alt="" loading="lazy"></figure>
 ]]></content>
     </entry>
